@@ -1,0 +1,12 @@
+---
+title: "PhD Jiahuan Niu"
+---
+
+
+About Me
+
+I am a PhD student researching small mammal population dynamics within grassland ecosystems, with a particular focus on the ecological impacts and management of plateau zokors and pikas.
+
+My research integrates traditional field ecology with advanced computational methods. I utilize spatial analysis (GIS and remote sensing) to understand landscape-level changes and apply bioinformatics—specifically genome skimming and metagenomics—to conduct high-resolution dietary comparisons of herbivores across different habitats.
+
+By combining geospatial data, statistical modeling in R, and sequence analysis, my work aims to provide a more comprehensive understanding of herbivore interactions and ecosystem health.
