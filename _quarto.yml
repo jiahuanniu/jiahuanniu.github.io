@@ -5,6 +5,8 @@ website:
   title: "my-research-site"
   navbar:
     left:
+      - href: blog.qmd
+        test: Blog 
       - href: index.qmd
         text: Home
       - about.qmd

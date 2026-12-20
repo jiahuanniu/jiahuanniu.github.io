@@ -1,5 +1,13 @@
 ---
-title: "About"
+title: "About this site"
 ---
 
-About this site
+I'm an ecologist works on grassland and herbivore.
+
+I love nature, climbing mountains, birds, insects.
+
+Nice to meet you.
+
+My email address: jiahuanniu\@gmail.com
+
+![Niu's photo](images/1.jpg){fig-align="center"}

@@ -1,0 +1,5 @@
+---
+title: "Research Concept"
+date: "2026-12-20"
+categories: [Notes, Ecology]
+---
